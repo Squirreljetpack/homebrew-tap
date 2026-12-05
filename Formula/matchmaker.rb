@@ -1,25 +1,25 @@
 class Matchmaker < Formula
   desc "Command-line interface for the matchmaker fuzzy finder"
   homepage "https://github.com/Squirreljetpack/matchmaker"
-  version "0.2.2"
+  version "0.2.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/Squirreljetpack/matchmaker/releases/download/v0.2.2/matchmaker-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "00688838abecc63deaae09a82225a4cdb71f11e98968468a56b3aae4b687f82a"
+      url "https://github.com/Squirreljetpack/matchmaker/releases/download/v0.2.3/matchmaker-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "b6564afcba20136111bc5d293736e9a05380f157cc6b22e36971a51edad32fea"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Squirreljetpack/matchmaker/releases/download/v0.2.2/matchmaker-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "3e34cd13c4105cb67337d59a7a33b3bf2bd24a92e7cc45a9c6f75eabd3caaace"
+      url "https://github.com/Squirreljetpack/matchmaker/releases/download/v0.2.3/matchmaker-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "f1a34a95a148a10efff10c222d7d92988effd8a86bac710132a7f2e660a47e09"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/Squirreljetpack/matchmaker/releases/download/v0.2.2/matchmaker-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "3447a0ef5edc3843b6f0a9fbe4563ed3887b39133347edf8be63307581048adb"
+      url "https://github.com/Squirreljetpack/matchmaker/releases/download/v0.2.3/matchmaker-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "ae1c157c498fe5f7ad000fb577bb4000e808489f76d940dda64343498cc61387"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Squirreljetpack/matchmaker/releases/download/v0.2.2/matchmaker-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "bdaf0cbb2ebe10b3201404083e22068c3afaab33f5b7d56c592c09776b343bc6"
+      url "https://github.com/Squirreljetpack/matchmaker/releases/download/v0.2.3/matchmaker-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "a812c350a914b19eea41697c1efb8d58ff7528ab723a6a196d1fca0f7f07fe07"
     end
   end
   license "AGPL-3.0-only"
