@@ -1,25 +1,25 @@
 class Fist < Formula
   desc "F:st: fast, extensible terminal file manager"
   homepage "https://github.com/Squirreljetpack/fist"
-  version "0.0.10"
+  version "0.0.11"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/Squirreljetpack/fist/releases/download/v0.0.10/fist-aarch64-apple-darwin.tar.xz"
-      sha256 "0b1df6e8f7ea175be47473d04e87aad8923b99e663fe517ce154bb4994d57cff"
+      url "https://github.com/Squirreljetpack/fist/releases/download/v0.0.11/fist-aarch64-apple-darwin.tar.xz"
+      sha256 "5065c1db54588a72c5b4e395b22e3d5c2e9cf9fccb211857d3502ba1b583de8a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Squirreljetpack/fist/releases/download/v0.0.10/fist-x86_64-apple-darwin.tar.xz"
-      sha256 "ecb48f2b4da7ac845f933c66f6de988378f27f8a59f49389a44be9818ace694c"
+      url "https://github.com/Squirreljetpack/fist/releases/download/v0.0.11/fist-x86_64-apple-darwin.tar.xz"
+      sha256 "ccc67a5c7a54834fc076c4dfa7fd08769284d7a0209b8c61e58e5ed3e3125e6b"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/Squirreljetpack/fist/releases/download/v0.0.10/fist-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "896b80ca11bb9c585ce081cc7bf3a18823af6f5736dbf3631c5494e06675d816"
+      url "https://github.com/Squirreljetpack/fist/releases/download/v0.0.11/fist-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "f8a8d16558b0c2aa9d19ac181618379664f37e0f7dc132e6800411a4617f2f17"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Squirreljetpack/fist/releases/download/v0.0.10/fist-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "60cd87f897ed5d7ed7c0a492e2d61dc747db3fafcfe1df1d15f7bc41278c0481"
+      url "https://github.com/Squirreljetpack/fist/releases/download/v0.0.11/fist-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "8b534bb9df5241da19f32bf2942fc4d277466835bc19fa234babd75bdab73577"
     end
   end
   license "AGPL-3.0-only"
